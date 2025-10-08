@@ -1,16 +1,14 @@
 * {
-  font-family: "JetBrains Mono Nerd Font";
+  font-family: "Caskaydia Cove Nerd Font Mono";
   border: none;
   border-radius: 0px;
   font-size: 14px;
 }
 
 window#waybar {
-  border-bottom: 0px solid #fff;
   transition-property: background-color;
   transition-duration: .5s;
-  background-color: #252525;
-  box-shadow: 0px -2px 2px 0px #050505 inset;
+  background-color: rgba(0,0,0,0);
 }
 
 button {
@@ -22,7 +20,7 @@ button:hover {
 }
 
 #workspaces {
-  color: #FFF;
+  color: #808080;
   margin: 0px 1px 2px 1px;
   padding: 1px 1px;
   font-weight: normal;
@@ -30,35 +28,34 @@ button:hover {
 }
 
 #workspaces button {
-  color: #FFF;
-  padding: 0px 7px;
-  margin: 1px 2px;
+  color: #808080;
+  margin: 0px 5px;
+  padding: 3px 7px;
+  box-shadow: 0px -2px 0px 0px #FFF inset;
   transition: all 0.1s ease-in-out;
-  border-radius: 4px;
-  box-shadow: 0px 1px 2px #505050 inset, 0px 0px 2px #050505;
 }
 
 #workspaces button.active {
-  box-shadow: 0px 1px 2px 1px #050505 inset, 0px -2px 2px -1px #808080 inset;
-  font-weight: bold;
-  transition: all 0.1s ease-in-out;
+  color: #FFF;
+  box-shadow: 0px -2px 0px 0px #FFF inset;
+  background: linear-gradient(rgba(0,0,0,0),rgba(255,255,255,0.5));
 }
 
 #workspaces button:hover {
-  box-shadow: 0px 1px 2px 1px #505050 inset, 0px 0px 2px 1px #050505;
-  transition: all 0.1s ease-in-out;
+  background: linear-gradient(rgba(0,0,0,0),rgba(255,255,255,0.25));
 }
 
-#workspaces button.active:hover {
-  box-shadow: 0px 1px 2px 1px #050505 inset, 0px -2px 2px -1px #707070 inset;
-  font-weight: bold;
-  transition: all 0.1s ease-in-out;
-}
+/*
+ *#workspaces button.active:hover {
+ *  box-shadow: 0px 1px 2px 1px #050505 inset, 0px -2px 2px -1px #707070 inset;
+ *  font-weight: bold;
+ *  transition: all 0.1s ease-in-out;
+ *}
+ */
 
 #window {
   color: #FFF;
   font-size: 16px;
-  font-weight: bold;
 }
 
 #pulseaudio,
