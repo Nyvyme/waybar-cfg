@@ -1,0 +1,83 @@
+* {
+  font-family: "JetBrains Mono Nerd Font";
+  border: none;
+  border-radius: 0px;
+  font-size: 14px;
+}
+
+window#waybar {
+  border-bottom: 0px solid #fff;
+  transition-property: background-color;
+  transition-duration: .5s;
+  background-color: #252525;
+  box-shadow: 0px -2px 2px 0px #050505 inset;
+}
+
+button {
+  background: inherit;
+}
+
+button:hover {
+  background: inherit;
+}
+
+#workspaces {
+  color: #FFF;
+  margin: 0px 1px 2px 1px;
+  padding: 1px 1px;
+  font-weight: normal;
+  font-style: normal;
+}
+
+#workspaces button {
+  color: #FFF;
+  padding: 0px 7px;
+  margin: 1px 2px;
+  transition: all 0.1s ease-in-out;
+  border-radius: 4px;
+  box-shadow: 0px 1px 2px #505050 inset, 0px 0px 2px #050505;
+}
+
+#workspaces button.active {
+  box-shadow: 0px 1px 2px 1px #050505 inset, 0px -2px 2px -1px #808080 inset;
+  font-weight: bold;
+  transition: all 0.1s ease-in-out;
+}
+
+#workspaces button:hover {
+  box-shadow: 0px 1px 2px 1px #505050 inset, 0px 0px 2px 1px #050505;
+  transition: all 0.1s ease-in-out;
+}
+
+#workspaces button.active:hover {
+  box-shadow: 0px 1px 2px 1px #050505 inset, 0px -2px 2px -1px #707070 inset;
+  font-weight: bold;
+  transition: all 0.1s ease-in-out;
+}
+
+#window {
+  color: #FFF;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#pulseaudio,
+#language,
+#memory,
+#network,
+#cpu,
+#clock {
+  margin: 3px;
+  padding: 3px 5px;
+}
+
+#tray menu {
+  background-color: #252525;
+  color: #fff;
+  padding: 5px 6px;
+  box-shadow: 0px 0px 2px #050505 inset;
+}
+
+#pulseaudio.muted {
+  color: #F88;
+}
