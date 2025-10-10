@@ -8,7 +8,8 @@
 window#waybar {
   transition-property: background-color;
   transition-duration: .5s;
-  background-color: rgba(0,0,0,0);
+  background-color: rgba(255,255,255,0.15);
+  border-radius: 5px;
 }
 
 button {
@@ -20,38 +21,36 @@ button:hover {
 }
 
 #workspaces {
-  color: #808080;
-  margin: 0px 1px 2px 1px;
-  padding: 1px 1px;
-  font-weight: normal;
-  font-style: normal;
+  color: #000;
+  background: linear-gradient(
+                to right,
+                rgba(255,255,255,0.75),
+                rgba(255,255,255,0.75) 80%,
+                rgba(255,255,255,0));
+  padding-right: 30px;
+  border-radius: 5px 0px 0px 5px;
 }
 
 #workspaces button {
-  color: #808080;
-  margin: 0px 5px;
+  background: transparent;
+  color: #101010;
   padding: 3px 7px;
-  box-shadow: 0px -2px 0px 0px #FFF inset;
+  margin: 2px 2px;
+  box-shadow: 0px -2px 0px 0px #000 inset;
   transition: all 0.1s ease-in-out;
 }
 
 #workspaces button.active {
-  color: #FFF;
-  box-shadow: 0px -2px 0px 0px #FFF inset;
-  background: linear-gradient(rgba(0,0,0,0),rgba(255,255,255,0.5));
+  color: #000;
+  box-shadow: 0px -2px 0px 0px #000 inset;
+  background: linear-gradient(rgba(0,0,0,0),rgba(0,0,0,0) 50%, rgba(0,0,0,0.5));
 }
 
 #workspaces button:hover {
-  background: linear-gradient(rgba(0,0,0,0),rgba(255,255,255,0.25));
+  background: linear-gradient(rgba(0,0,0,0),rgba(0,0,0,0) 50%, rgba(0,0,0,0.25));
+  font-style: normal;
+  font-weight: normal;
 }
-
-/*
- *#workspaces button.active:hover {
- *  box-shadow: 0px 1px 2px 1px #050505 inset, 0px -2px 2px -1px #707070 inset;
- *  font-weight: bold;
- *  transition: all 0.1s ease-in-out;
- *}
- */
 
 #window {
   color: #FFF;
@@ -64,17 +63,42 @@ button:hover {
 #network,
 #cpu,
 #clock {
+  color: #000;
   margin: 3px;
-  padding: 3px 5px;
+  padding-left: 5px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+}
+
+#tray {
+  background: linear-gradient(
+                to left,
+                rgba(0,0,0,0),
+                rgba(0,0,0,0.75) 20%,
+                rgba(0,0,0,0.75) 80%,
+                rgba(0,0,0,0));
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 #tray menu {
-  background-color: #252525;
-  color: #fff;
+  background-color: rgba(255,255,255,0.75);
+  border-radius: 5px;
+  color: #000;
   padding: 5px 6px;
-  box-shadow: 0px 0px 2px #050505 inset;
 }
 
 #pulseaudio.muted {
-  color: #F88;
+  color: #F00;
+}
+
+.modules-right {
+  background: linear-gradient(
+                to left,
+                rgba(255,255,255,0.75),
+                rgba(255,255,255,0.75) 80%,
+                rgba(255,255,255,0));
+  padding-left: 50px;
+
+  border-radius: 0px 5px 5px 0px;
 }
